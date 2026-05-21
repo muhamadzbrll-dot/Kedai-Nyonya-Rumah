@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pembayaran</title>
+
+<!-- Bootstrap -->
+<link rel="stylesheet" href="../css/bootstrap.min.css">
+<link rel="stylesheet" href="../assest/style.css">
+
+</head>
+
+<body class="bg-light">
+
+<!-- NAVBAR SIMPLE -->
+<nav class="navbar navbar-dark bg-success">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            Pembayaran
+        </a>
+
+        <div class="d-flex gap-3">
+            <a href="dashboard.html" class="btn btn-light btn-sm">Dashboard</a>
+            <a href="../login.html" onclick="logout()" class="btn btn-outline-light btn-sm">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENT -->
+<section class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <div class="card shadow">
+
+                <div class="card-body p-4">
+
+                    <h2 class="text-center fw-bold mb-4">
+                        PAYMENT
+                    </h2>
+
+                    <div class="mb-3 text-center">
+                        <p id="infoUser" class="mb-1 fw-bold"></p>
+                        <p id="infoMeja" class="text-muted"></p>
+                    </div>
+
+                    <div class="table-responsive">
+
+                        <table class="table table-bordered text-center align-middle">
+
+                            <thead class="table-success">
+                                <tr>
+                                    <th>Order</th>
+                                    <th>Qty</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="listPesanan"></tbody>
+
+                        </table>
+
+                    </div>
+
+                    <h4 class="text-end fw-bold mt-3" id="totalAkhir"></h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white text-center py-3 fixed-bottom">
+    <h6 class="mb-0">@Kedai Rumah Nyonya</h6>
+</footer>
+
+<script src="../js/pembayaran.js"></script>
+
+</body>
+</html>

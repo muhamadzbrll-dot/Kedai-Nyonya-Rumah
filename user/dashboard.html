@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User</title>
+
+    
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assest/style.css">
+
+</head>
+
+<body>
+
+    
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            Kedai Nyonya Rumah
+        </a>
+
+        <div class="navbar-nav ms-auto">
+
+            <a class="nav-link text-white" href="../user.html">
+                Beranda
+            </a>
+
+            <a class="nav-link text-white" href="riwayat.html">
+                Riwayat Pesanan
+            </a>
+
+            <a class="btn btn-light ms-3" href="../login.html">
+                Logout
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- MENU -->
+<section class="container py-5">
+
+    <h3 id="welcome" class="text-center mt-4"></h3>
+
+    <h1 class="text-center mb-5">
+        Daftar Menu
+    </h1>
+
+    <div class="row text-center">
+
+        <!-- CARD 1 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Campur-Bali.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Campur Bali</h5>
+
+                    <p>Rp.65.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Campur Bali',65000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Goreng.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Goreng</h5>
+
+                    <p>Rp.40.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Goreng',40000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/nasi-sei-sapi.png" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Sei Sapi</h5>
+
+                    <p>Rp.55.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Sei Sapi',55000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Tongseng-Kambing.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Tongseng Kambing</h5>
+
+                    <p>Rp.42.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Tongseng Kambing',42000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white text-center py-3">
+
+    @Kedai Rumah Nyonya
+
+</footer>
+
+<!-- JS -->
+ <script src="../js/bootstrap.bundle.min.js"></script>
+ <script src="../js/dashboard.js"></script>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assest/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            Kedai Nyonya Rumah
+        </a>
+
+        <div class="navbar-nav ms-auto">
+
+            <a class="nav-link text-white" href="../index.html">
+                Beranda
+            </a>
+
+            <a class="nav-link text-white" href="pesanan.html">
+                Riwayat Pesanan
+            </a>
+
+            <button class="btn btn-light ms-3" onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- MENU -->
+<section class="container py-5">
+
+    <h3 id="welcome" class="text-center mt-4"></h3>
+
+    <h1 class="text-center mb-5">
+        Daftar Menu
+    </h1>
+
+    <div class="row text-center">
+
+        <!-- CARD 1 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Campur-Bali.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Campur Bali</h5>
+
+                    <p>Rp.65.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Campur Bali',65000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Goreng.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Goreng</h5>
+
+                    <p>Rp.40.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Goreng',40000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/nasi-sei-sapi.png" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Sei Sapi</h5>
+
+                    <p>Rp.55.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Sei Sapi',55000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="col-md-3 my-3">
+
+            <div class="card shadow">
+
+                <img src="../assest/Nasi-Tongseng-Kambing.jpg" class="card-img-top p-3">
+
+                <div class="card-body">
+
+                    <h5>Nasi Tongseng Kambing</h5>
+
+                    <p>Rp.42.000</p>
+
+                    <button 
+                        class="btn btn-success"
+                        onclick="pesan('Nasi Tongseng Kambing',42000)"
+                    >
+                        Pesan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white text-center py-3">
+
+    @Kedai Rumah Nyonya
+
+</footer>
+
+<!-- JS -->
+<script src="../js/bootstrap.bundle.min.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>
